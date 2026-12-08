@@ -128,3 +128,5 @@ password: no secret is asked nor kept. Nothing leaves your local network.
   to 9 of each group, without their names.
 - No restart, on-screen message or menus yet.
 - Never tested with a real device: the real answers may differ.
+
+madVR and its logo are trademarks of madVR Labs, LLC, as is Envy. This integration is unofficial and is not affiliated with, endorsed or sponsored by madVR Labs, LLC.

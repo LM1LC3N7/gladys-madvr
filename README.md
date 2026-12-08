@@ -80,8 +80,7 @@ real handlers against the SDK's fake Gladys.
   [LM1LC3N7/gladys-jvc-projector](https://github.com/LM1LC3N7/gladys-jvc-projector)
   (same author, Apache-2.0).
 
-madVR and Envy are trademarks of their owner (madVR Labs), used here only to
-name the compatible products.
+madVR and its logo are trademarks of madVR Labs, LLC, as is Envy. This integration is unofficial and is not affiliated with, endorsed or sponsored by madVR Labs, LLC.
 
 ## Releasing
 

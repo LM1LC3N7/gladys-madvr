@@ -189,3 +189,4 @@ up to date at the end of every milestone.
   panel) does not cancel it. R4: `protectiveSend` records that a session
   opened (`context.opened`); then the command never concludes "already off"
   ("does not answer, nothing sent" instead).
+- 2026-12-08 — Logo: permitted; header logo (white version, dark card) of https://madvrenvy.com (wp-content/uploads/2020/09/MadVR_logo_blanc.png); no terms or brand clause on the site (privacy page only); holder read in the footer: madVR Labs, LLC.

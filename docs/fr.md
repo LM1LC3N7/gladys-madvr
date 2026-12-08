@@ -130,3 +130,5 @@ réseau local.
   1 à 9 de chaque groupe, sans leurs noms.
 - Pas encore de redémarrage, de message à l'écran ni de menus.
 - Jamais testé avec un vrai appareil : les réponses réelles peuvent différer.
+
+madVR et son logo sont des marques de madVR Labs, LLC, tout comme Envy. Cette intégration est non officielle, sans lien avec madVR Labs, LLC ni approuvée par madVR Labs, LLC.

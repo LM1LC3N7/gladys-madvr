@@ -46,3 +46,5 @@ The structure of the app, the `/data` store, the command queue and budget,
 the identity check by MAC address and the handler wiring follow this
 integration of the same author, under the Apache License 2.0 of this
 repository.
+
+madVR and its logo are trademarks of madVR Labs, LLC, as is Envy. This integration is unofficial and is not affiliated with, endorsed or sponsored by madVR Labs, LLC.
